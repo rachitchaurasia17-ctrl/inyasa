@@ -7,12 +7,11 @@ Hand-built single-page site: bridal couture, designer suits, lehengas, embroider
 ## Structure
 
 ```
-site/
-├─ index.html              # the website
-├─ assets/css/styles.css   # styles (wine + gold luxury theme)
-├─ assets/js/main.js       # nav, gallery filter, lightbox, scroll reveal
-└─ assets/img/             # brand photography
-serve.js                   # tiny static preview server
+index.html                # the website
+assets/css/styles.css     # styles (wine + gold luxury theme)
+assets/js/main.js         # nav, gallery filter, lightbox, scroll reveal
+assets/img/               # brand photography
+serve.js                  # tiny static preview server
 ```
 
 ## Run locally

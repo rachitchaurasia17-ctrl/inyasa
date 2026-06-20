@@ -1,7 +1,7 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
-const root = path.join(__dirname, "site");
+const root = __dirname;
 const types = { ".html":"text/html", ".css":"text/css", ".js":"text/javascript",
   ".jpg":"image/jpeg", ".jpeg":"image/jpeg", ".webp":"image/webp", ".png":"image/png", ".svg":"image/svg+xml" };
 http.createServer((req, res) => {
