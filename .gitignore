@@ -1,0 +1,8 @@
+# Loose source photos in project root (originals live re-named under site/assets/img)
+/unnamed*.jpg
+/unnamed*.webp
+
+# Tooling / local
+.claude/
+node_modules/
+*.log
